@@ -67,7 +67,7 @@
             <p class="updated">Last Updated: November 28, 2026</p>
 
             <div class="highlight-box">
-                <p><strong>Summary:</strong> Silaro is designed with privacy in mind. Your collection data is stored locally on your device by default. Cloud sync and AI features are optional and require your consent. We don't sell your personal data.</p>
+                <p><strong>Summary:</strong> Silaro is designed with privacy in mind. Your data is stored on your device and on our servers, including when you use the app as a guest. We don't sell your personal data.</p>
             </div>
 
             <h2>1. Information We Collect</h2>
@@ -86,7 +86,7 @@
             </ul>
 
             <h3>1.3 Usage Data</h3>
-            <p>Anonymous analytics to improve the app:</p>
+            <p>Analytics to improve the app:</p>
             <ul>
                 <li>App usage patterns and feature interactions</li>
                 <li>Search queries (anonymized)</li>
@@ -95,7 +95,7 @@
             </ul>
 
             <h3>1.4 Location Data</h3>
-            <p>With your permission, we collect your approximate location to provide weather-based fragrance recommendations. Location data is only used for this purpose and is not stored permanently.</p>
+            <p>If you allow location access, your device's location is sent through our server to WeatherAPI.com, rounded to about 10 km, to get the weather. The weather is included in the request to our AI provider; your location is not. We do not save coordinates to your account; your device keeps a local copy.</p>
 
             <h3>1.5 Advertising</h3>
             <p>For users who consent to personalized advertising:</p>
@@ -109,7 +109,7 @@
                 <li><strong>Provide Core Features:</strong> Manage your collection, search fragrances, create wishlists</li>
                 <li><strong>AI Recommendations:</strong> Analyze your preferences to suggest new fragrances</li>
                 <li><strong>Weather Integration:</strong> Provide weather-appropriate fragrance suggestions</li>
-                <li><strong>Cloud Sync:</strong> Backup and sync your data across devices (optional)</li>
+                <li><strong>Cloud Sync:</strong> Back up and sync your data across devices</li>
                 <li><strong>Improve the App:</strong> Analyze usage patterns to enhance features</li>
                 <li><strong>Display Advertising:</strong> Show relevant ads to free users</li>
                 <li><strong>Customer Support:</strong> Respond to your inquiries and troubleshoot issues</li>
@@ -119,26 +119,21 @@
             <p>To provide our features, we work with trusted third-party services for the following purposes:</p>
             <ul>
                 <li><strong>Sign-in & Cloud Sync:</strong> To let you create an account and sync your collection across devices</li>
-                <li><strong>AI Recommendations:</strong> To power personalized fragrance suggestions (your data is sent anonymized)</li>
+                <li><strong>AI Recommendations:</strong> AI features send perfume details (including custom perfumes), your answers, and, for daily suggestions, the weather. We do not attach your name, email or user ID.</li>
                 <li><strong>Subscription Management:</strong> To manage your Silaro PRO subscription through Apple/Google</li>
                 <li><strong>Weather Data:</strong> To provide weather-appropriate fragrance recommendations</li>
                 <li><strong>Advertising:</strong> To show ads to free users (you can opt out of personalized ads)</li>
-                <li><strong>Analytics & Error Reporting:</strong> To improve the app and fix issues (anonymous data only)</li>
+                <li><strong>Analytics & Error Reporting:</strong> To improve the app and fix issues. Analytics and subscription services use an app user identifier. Error reporting may include your IP address and session replays.</li>
             </ul>
             <p>All data shared with these services is limited to what is necessary for each purpose. We do not sell your data to any third party.</p>
 
             <h2>4. Data Storage and Security</h2>
 
             <h3>4.1 Local Storage</h3>
-            <p>By default, your data is stored locally on your device. It never leaves your phone unless you sign in to an account, which backs it up and syncs it across your devices.</p>
+            <p>Your data is stored on your device and on our servers, including when you use the app as a guest. Guests are assigned a random identifier, and their collection, lists, custom perfumes, settings, progress and wearing diary (including notes) sync automatically.</p>
 
             <h3>4.2 Cloud Storage</h3>
-            <p>If you sign in:</p>
-            <ul>
-                <li>Your data is encrypted during transfer</li>
-                <li>Stored securely on Cloudflare servers</li>
-                <li>Protected by industry-standard security measures</li>
-            </ul>
+            <p>Your data is encrypted in transit and stored on Cloudflare. App versions up to 3.2.0 may also use Google Firestore.</p>
 
             <h3>4.3 Data Retention</h3>
             <ul>
