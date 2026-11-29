@@ -89,7 +89,9 @@
             <p>Analytics to improve the app:</p>
             <ul>
                 <li>App usage patterns and feature interactions</li>
-                <li>Search activity (such as the length of a query)</li>
+                <li>Search text is sent to our servers to return results; analytics only records its length</li>
+                <li>IP address, used to limit abuse. If the app cannot establish a session, it is recorded in our usage logs in place of a user ID</li>
+                <li>Visits to our website (silaro.app), measured with Google Analytics</li>
                 <li>Error logs and crash reports</li>
                 <li>Device information (model, OS version)</li>
             </ul>
@@ -98,7 +100,7 @@
             <p>If you allow location access, your device's location is sent through our server to WeatherAPI.com, rounded to about 10 km, to get the weather. The weather is included in the request to our AI provider; your location is not. We do not save coordinates to your account; your device keeps a local copy.</p>
 
             <h3>1.5 Advertising</h3>
-            <p>For users who consent to personalized advertising:</p>
+            <p>For free users, our advertising partner may receive:</p>
             <ul>
                 <li>An advertising identifier used by your device</li>
                 <li>Ad interaction data</li>
@@ -131,15 +133,15 @@
                 <li><strong>AI Recommendations:</strong> AI features send perfume details (including custom perfumes), your answers, and, for daily suggestions, the weather. We do not attach your name, email or user ID.</li>
                 <li><strong>Subscription Management:</strong> To manage your Silaro PRO subscription through Apple/Google</li>
                 <li><strong>Weather Data:</strong> To provide weather-appropriate fragrance recommendations</li>
-                <li><strong>Advertising:</strong> To show ads to free users (you can opt out of personalized ads)</li>
-                <li><strong>Analytics & Error Reporting:</strong> To improve the app and fix issues. Analytics and subscription services use an app user identifier. Error reporting may include your IP address and session replays.</li>
+                <li><strong>Advertising:</strong> To show ads to free users (you can limit ad personalization in your device settings)</li>
+                <li><strong>Analytics & Error Reporting:</strong> To improve the app and fix issues. Analytics, crash reporting and subscription services use an app user identifier. Error reporting may include your IP address and session replays.</li>
             </ul>
             <p>All data shared with these services is limited to what is necessary for each purpose. We do not sell your data to any third party.</p>
 
             <h2>4. Data Storage and Security</h2>
 
             <h3>4.1 Local Storage</h3>
-            <p>Your data is stored on your device and on our servers, including when you use the app as a guest. Guests are assigned a random identifier, and their collection, lists, custom perfumes, settings, progress and wearing diary (including notes) sync automatically.</p>
+            <p>Your data is stored on your device and on our servers, including when you use the app as a guest. Guests are assigned a random identifier, issued by Google Firebase Authentication, and their collection, lists, custom perfumes, settings, progress and wearing diary (including notes) sync automatically.</p>
 
             <h3>4.2 Cloud Storage</h3>
             <p>Your data is encrypted in transit and stored on Cloudflare. App versions up to 3.2.0 may also use Google Firestore.</p>
@@ -157,13 +159,13 @@
             <h2>5. Advertising</h2>
             <p>Free users see advertisements. You have choices:</p>
             <ul>
-                <li><strong>Personalized Ads:</strong> Tailored to your interests (requires consent)</li>
-                <li><strong>Non-Personalized Ads:</strong> Generic ads if you decline tracking</li>
+                <li><strong>Personalized Ads:</strong> Tailored to your interests. In the EEA and the UK we ask for your consent first. Elsewhere they may be shown by default; on iOS the advertising identifier is only used if you allow tracking</li>
+                <li><strong>Non-Personalized Ads:</strong> Shown in the EEA and the UK if you do not consent</li>
                 <li><strong>Ad-Free Experience:</strong> Available with a Silaro PRO subscription</li>
             </ul>
 
             <div class="highlight-box">
-                <p><strong>App Tracking Transparency:</strong> On iOS, we request your permission before tracking your activity across other apps. You can change this anytime in Settings > Privacy > Tracking.</p>
+                <p><strong>App Tracking Transparency:</strong> On iOS, we request your permission before tracking your activity across other apps. You can change this anytime in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
             </div>
 
             <h2>6. Your Rights</h2>
@@ -199,15 +201,10 @@
             <p>Your data may be processed in countries other than your own, including the United States. We ensure appropriate safeguards are in place for international transfers.</p>
 
             <h2>10. Changes to This Policy</h2>
-            <p>We may update this Privacy Policy periodically. We will notify you of significant changes through:</p>
-            <ul>
-                <li>In-app notifications</li>
-                <li>Email (if you're registered)</li>
-                <li>Updating the "Last Updated" date above</li>
-            </ul>
+            <p>We may update this Privacy Policy periodically. We will post the updated version on this page and update the "Last Updated" date above.</p>
 
             <h2>11. Delete Your Data</h2>
-            <p>You can delete your account or your guest data in the app, under Settings. This removes your collection, lists, custom perfumes, settings, progress and wearing diary from our main database, along with your sign-in account. Usage and billing event logs are kept without your user ID. Purchase help requests, database backups, analytics, crash and error reports, and subscription records follow their own retention periods. Data that app versions up to 3.2.0 stored in Google Firestore is deleted separately. Deleting your account does not cancel a subscription.</p>
+            <p>You can delete your account or your guest data in the app, under Settings. This removes your collection, lists, custom perfumes, settings, progress and wearing diary from our main database, along with your sign-in account. Usage and billing event logs are kept without your user ID. Cached collection analysis results are not linked to your user ID in readable form and expire within about 37 days. Purchase help requests, database backups, analytics, crash and error reports, and subscription records follow their own retention periods. Data that app versions up to 3.2.0 stored in Google Firestore is deleted separately. Deleting your account does not cancel a subscription.</p>
             <p>You can also:</p>
             <ul>
                 <li>Visit our <a href="../delete-account.html">Account Deletion Page</a></li>
