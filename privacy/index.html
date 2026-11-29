@@ -72,7 +72,7 @@
             <h2>1. Information We Collect</h2>
 
             <h3>1.1 Account Information (Optional)</h3>
-            <p>When you choose to sign in with Google or Apple, a unique User ID is created for your account. Your name, email, and profile picture are provided by the sign-in provider but are <strong>only stored locally on your device</strong> for display purposes. They are not uploaded to our servers.</p>
+            <p>When you choose to sign in with Google or Apple, a unique User ID is created for your account. Your name, email, and profile picture come from the sign-in provider. Our sign-in service (Google Firebase Authentication) keeps them with your account, and your device keeps a copy to show them. They are not stored in our database with your collection. If you write to us or use the purchase help form, we also receive the email address you give us.</p>
             <p>Sign-in is completely optional. You can use Silaro without creating an account.</p>
 
             <h3>1.2 Collection Data</h3>
@@ -88,7 +88,7 @@
             <p>Analytics to improve the app:</p>
             <ul>
                 <li>App usage patterns and feature interactions</li>
-                <li>Search queries (anonymized)</li>
+                <li>Search activity (such as the length of a query)</li>
                 <li>Error logs and crash reports</li>
                 <li>Device information (model, OS version)</li>
             </ul>
@@ -102,6 +102,15 @@
                 <li>An advertising identifier used by your device</li>
                 <li>Ad interaction data</li>
             </ul>
+
+            <h3>1.6 Purchase Help Requests</h3>
+            <p>If you use our purchase help form because you paid for Silaro PRO and cannot restore it, we store:</p>
+            <ul>
+                <li>The email address you give us and your message</li>
+                <li>Your User ID (only if you opened the form from the app), the platform where you bought (App Store or Google Play) and the store order ID, if you provide it</li>
+                <li>The app language and version, and the country the request was sent from. We do not store your IP address with your request; it is used briefly (up to about a day) to limit abuse and to verify the anti-bot check with Cloudflare.</li>
+            </ul>
+            <p>We use this information only to find your purchase and resolve your request. The form is protected by Cloudflare Turnstile to block automated abuse. Requests are deleted 90 days after they are resolved, and never kept longer than 180 days. To have your request deleted sooner, email us at <a href="#" class="js-email" data-subj="Delete my purchase help request" data-show-addr="1"></a> with the reference you received (SR-…) or the email address you used.</p>
 
             <h2>2. How We Use Your Information</h2>
             <ul>
@@ -137,9 +146,11 @@
             <h3>4.3 Data Retention</h3>
             <ul>
                 <li><strong>Account Data:</strong> Kept while your account is active</li>
-                <li><strong>Analytics Data:</strong> Kept for up to 26 months</li>
-                <li><strong>Error Reports:</strong> Kept for 90 days</li>
-                <li><strong>Local Data:</strong> Kept until you delete the app</li>
+                <li><strong>Analytics Data:</strong> Kept for the retention period set in our analytics service</li>
+                <li><strong>Error Reports:</strong> Kept for the retention period set in our error reporting services</li>
+                <li><strong>Purchase Help Requests:</strong> Deleted 90 days after being resolved, 180 days at most</li>
+                <li><strong>Local Data:</strong> Kept on your device until you delete the app. Deleting the app does not delete the copy on our servers</li>
+                <li><strong>Guest Data on our Servers:</strong> Kept until you delete it in the app</li>
             </ul>
 
             <h2>5. Advertising</h2>
@@ -159,7 +170,7 @@
             <ul>
                 <li><strong>Access:</strong> Request a copy of your personal data</li>
                 <li><strong>Correction:</strong> Update inaccurate information</li>
-                <li><strong>Deletion:</strong> Delete your account and all associated data</li>
+                <li><strong>Deletion:</strong> Delete your account or your guest data, as described in section 11</li>
                 <li><strong>Portability:</strong> Export your collection data</li>
                 <li><strong>Opt-Out:</strong> Decline personalized advertising</li>
                 <li><strong>Withdraw Consent:</strong> Revoke any permissions you've granted</li>
@@ -195,7 +206,8 @@
             </ul>
 
             <h2>11. Delete Your Data</h2>
-            <p>To delete your account and all associated data:</p>
+            <p>You can delete your account or your guest data in the app, under Settings. This removes your collection, lists, custom perfumes, settings, progress and wearing diary from our main database, along with your sign-in account. Usage and billing event logs are kept without your user ID. Purchase help requests, database backups, analytics, crash and error reports, and subscription records follow their own retention periods. Data that app versions up to 3.2.0 stored in Google Firestore is deleted separately. Deleting your account does not cancel a subscription.</p>
+            <p>You can also:</p>
             <ul>
                 <li>Visit our <a href="../delete-account.html">Account Deletion Page</a></li>
                 <li>Or email us at <a href="#" class="js-email" data-subj="" data-show-addr="1"></a></li>
