@@ -12,14 +12,14 @@
     <meta property="og:url" content="https://silaro.app/delete-account.html">
     <meta property="og:title" content="Delete Your Account - Silaro">
     <meta property="og:description" content="Request deletion of your Silaro account and associated data.">
-    <meta property="og:image" content="https://silaro.app/images/app-icon.png">
+    <meta property="og:image" content="https://silaro.app/images/og-image.jpg">
     <meta property="og:site_name" content="Silaro">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Delete Your Account - Silaro">
     <meta name="twitter:description" content="Request deletion of your Silaro account and associated data.">
-    <meta name="twitter:image" content="https://silaro.app/images/app-icon.png">
+    <meta name="twitter:image" content="https://silaro.app/images/og-image.jpg">
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J6KQWNR8C5"></script>
@@ -30,8 +30,11 @@
         gtag('config', 'G-J6KQWNR8C5');
     </script>
 
-    <link rel="icon" type="image/png" href="images/app-icon.png">
-    <link rel="apple-touch-icon" href="images/app-icon.png">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="stylesheet" href="tokens.css">
     <link rel="stylesheet" href="styles.css">
 
     <style>
@@ -103,7 +106,7 @@
         .delete-btn:hover {
             background: var(--accent-dark);
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(182, 138, 58, 0.3);
+            box-shadow: 0 4px 12px rgba(140, 109, 51, 0.3);
         }
 
         .contact-btn {
@@ -127,7 +130,7 @@
         }
 
         .warning-note {
-            background: #FEF7E8;
+            background: var(--accent-muted);
             padding: 20px 24px;
             border-radius: var(--radius-md);
             margin: 24px 0;
@@ -154,8 +157,7 @@
     <nav class="nav">
         <div class="nav-content container">
             <a href="./" class="logo" style="display:flex;align-items:center;gap:10px;text-decoration:none">
-                <img src="images/app-icon.png" alt="Silaro" style="width:32px;height:32px;border-radius:8px">
-                <span style="font-family:'Manrope',sans-serif;font-size:1.2rem;font-weight:700;color:#B68A3A">Silaro</span>
+                <img src="images/brand/firma-horizontal-light.svg" alt="Silaro" width="102" height="44" style="display:block;height:44px;width:auto">
             </a>
             <div class="nav-links">
                 <a href="./">Home</a>
@@ -178,6 +180,7 @@
         <div class="container-narrow">
             <div class="deletion-card">
                 <h2>How to Request Account Deletion</h2>
+                <p>The fastest way is in the app: <strong>Settings &gt; Delete my account</strong>. It works with or without an account. You can also ask us by email:</p>
                 <ol>
                     <li>Send an email to our support team using the button below</li>
                     <li>Include the email address you used to sign in (Google or Apple)</li>
@@ -193,16 +196,19 @@ Sign-in method: [Google / Apple]">
 
             <div class="deletion-card">
                 <h2>What We Store</h2>
-                <p>Silaro stores very little about you. If you signed in, we keep:</p>
+                <p>Whether you signed in or used Silaro as a guest, we keep on our servers:</p>
                 <ul>
                     <li>Your perfume collection and wishlists</li>
                     <li>Custom perfumes you created</li>
+                    <li>Your progress and wearing diary, including notes</li>
+                    <li>Your device model, platform, app version, sign-in method and the dates you used the app</li>
+                    <li>The perfumes Silaro recommended to you, so it can avoid repeating them</li>
                     <li>Your app settings and preferences</li>
                     <li>Your subscription status</li>
                 </ul>
 
                 <div class="warning-note">
-                    <p><strong>We do NOT store your name, email, or profile photo</strong> on our servers. That information stays only on your device.</p>
+                    <p><strong>If you signed in with Google or Apple, your name, email and profile photo are kept by our sign-in service and on your device.</p>
                 </div>
             </div>
 
@@ -212,25 +218,29 @@ Sign-in method: [Google / Apple]">
                 <h3>Deleted immediately:</h3>
                 <ul>
                     <li>Your account and sign-in information</li>
-                    <li>All your synced data (collection, lists, settings, custom perfumes)</li>
+                    <li>All your synced data (collection, lists, custom perfumes, settings, progress and wearing diary)</li>
                 </ul>
 
-                <h3>Deleted within 30 days:</h3>
+                <h3>Not deleted with your account:</h3>
                 <ul>
-                    <li>Subscription records (managed by Apple/Google)</li>
-                    <li>Anonymous error reports</li>
+                    <li>Subscription records, kept by Apple or Google and our subscription service. Deleting your account does not cancel your subscription</li>
+                    <li>Usage and billing event logs, kept without your user ID</li>
+                    <li>Cached analysis results, not linked to your user ID in readable form, which expire within about 37 days</li>
+                    <li>Purchase help requests: deleted 90 days after they are resolved, 180 days at most</li>
+                    <li>Database backups, and data that app versions up to 3.2.0 stored in Google Firestore, which is deleted separately</li>
+                    <li>Analytics, crash and error reports, kept by those services under their own retention periods</li>
                 </ul>
 
                 <h3>Data on your phone:</h3>
                 <ul>
-                    <li>Uninstalling the app removes everything stored locally on your device</li>
+                    <li>Uninstalling the app removes what is stored on your device, not the copy on our servers</li>
                 </ul>
             </div>
 
             <div class="deletion-card">
-                <h2>Alternative: Local Data Only</h2>
+                <h2>If You Used Silaro as a Guest</h2>
                 <div class="highlight-box">
-                    <p>If you only used Silaro locally (without signing in with Google or Apple), simply <strong>uninstalling the app</strong> will remove all your data. No additional steps needed.</p>
+                    <p>Uninstalling the app does not delete the data on our servers. Before uninstalling, delete it in the app under <strong>Settings &gt; Delete my account</strong>. If you already uninstalled it, email us: without an account we may not be able to find your data.</p>
                 </div>
             </div>
 
